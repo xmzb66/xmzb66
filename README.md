@@ -26,7 +26,7 @@
 
 **独立设计与开发　 /　 Unreal Engine 5**　 ·　 第三人称环境解谜
 
-[![遗迹花园，戴尖帽的小小探险者面对石柱间的光之机关](assets/garden.jpg)](https://github.com/xmzb66/FirstGame1-Portfolio)
+[![遗迹花园，戴尖帽的小法师手持法杖，站在阳光下的红色蘑菇屋前](assets/garden.jpg?v=wizard)](https://github.com/xmzb66/FirstGame1-Portfolio)
 
 **[项目案例 PDF ↗](https://raw.githubusercontent.com/xmzb66/FirstGame1-Portfolio/main/01_FirstGame1_CaseStudy.pdf)**　　 [演示视频 MP4](https://github.com/xmzb66/FirstGame1-Portfolio/releases/download/v1.0.0/02_FirstGame1_DemoVideo.mp4)　　 [Windows 试玩包 · 约 484 MB](https://github.com/xmzb66/FirstGame1-Portfolio/releases/download/v1.0.0/03_FirstGame1_WindowsDemo.zip)
 
